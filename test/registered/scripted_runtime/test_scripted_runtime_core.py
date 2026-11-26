@@ -272,10 +272,10 @@ class TestScriptedRuntimeCore(ScriptedTestCase):
         )
 
     def test_get_all_node_lock_refs_held_during_run_released_after(self):
-        self.server.execute_script(self._script_lock_refs_held_then_released)
+        self.server.execute_script(self._script_all_node_lock_refs_held_then_released)
 
     @staticmethod
-    def _script_lock_refs_held_then_released(t: ScriptedContext):
+    def _script_all_node_lock_refs_held_then_released(t: ScriptedContext):
         t.flush_cache()
         yield
 
